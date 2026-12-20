@@ -5,6 +5,10 @@
 **Date:** 2026-12-20  
 **Status:** Preprint / research note — not peer reviewed
 
+**DOI:** [10.5281/zenodo.25454088](https://doi.org/10.5281/zenodo.25454088)  
+**Zenodo record:** <https://zenodo.org/records/25454088>  
+**GitHub release:** <https://github.com/XIANYU31415/padic-four-point-amplitude/releases/tag/v0.984.1>
+
 ## Abstract
 
 This note records results of the present project that go beyond the standard p-adic string amplitude, Ward-identity, Heitler K-matrix, Julia/Naimark dilation, little-group and Jacobi-polynomial techniques used here. We establish the exact standard-normalized $s=2$ partial-wave spectrum, the $\ell^1$ decomposition of the parity-odd background, the moving interior poles and the $s=4$ splitting of singularities, a Ward-covariant coefficient-level subtraction multiplying the residue-preserving subtraction by $(s-2)$, and the resulting universal finite-part scaling $\lambda_p$. We show that the original single-channel residue cannot be preserved together with full $S_4$ invariance, classify several new Levi-Civita tensor candidates and their little-group obstructions, and construct a positive-spectral truncation with a Julia dilation in ordinary Hilbert space. Explicit finite-$s$ numerical $K$-matrix data, the Jacobi criterion $P_{J-2}^{(0,4)}(4/s-1)$, exact rational recurrence certificates for $s=3,5$ up to $n=1000$, and the relation to Bessel endpoint regimes are given. We make no claim of exhaustive priority.
@@ -46,3 +50,4 @@ Unless a later version states otherwise, this release is distributed under the C
 ## Version history
 
 - **v0.984 (2026-12-20):** public preprint release with English and Chinese versions, expanded proof appendices, and anonymized author metadata.
+- **v0.984.1 (2026-12-20):** README math-rendering fix; archived on Zenodo under DOI [10.5281/zenodo.25454088](https://doi.org/10.5281/zenodo.25454088).

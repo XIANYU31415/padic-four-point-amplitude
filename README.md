@@ -7,7 +7,7 @@
 
 ## Abstract
 
-This note records results of the present project that go beyond the standard p-adic string amplitude, Ward-identity, Heitler K-matrix, Julia/Naimark dilation, little-group and Jacobi-polynomial techniques used here. We establish the exact standard-normalized \(s=2\) partial-wave spectrum, the \(\ell^1\) decomposition of the parity-odd background, the moving interior poles and the \(s=4\) splitting of singularities, a Ward-covariant coefficient-level subtraction multiplying the residue-preserving subtraction by \((s-2)\), and the resulting universal finite-part scaling \(\lambda_p\). We show that the original single-channel residue cannot be preserved together with full \(S_4\) invariance, classify several new Levi-Civita tensor candidates and their little-group obstructions, and construct a positive-spectral truncation with a Julia dilation in ordinary Hilbert space. Explicit finite-\(s\) numerical \(K\)-matrix data, the Jacobi criterion \(P_{J-2}^{(0,4)}(4/s-1)\), exact rational recurrence certificates for \(s=3,5\) up to \(n=1000\), and the relation to Bessel endpoint regimes are given. We make no claim of exhaustive priority.
+This note records results of the present project that go beyond the standard p-adic string amplitude, Ward-identity, Heitler K-matrix, Julia/Naimark dilation, little-group and Jacobi-polynomial techniques used here. We establish the exact standard-normalized $s=2$ partial-wave spectrum, the $\ell^1$ decomposition of the parity-odd background, the moving interior poles and the $s=4$ splitting of singularities, a Ward-covariant coefficient-level subtraction multiplying the residue-preserving subtraction by $(s-2)$, and the resulting universal finite-part scaling $\lambda_p$. We show that the original single-channel residue cannot be preserved together with full $S_4$ invariance, classify several new Levi-Civita tensor candidates and their little-group obstructions, and construct a positive-spectral truncation with a Julia dilation in ordinary Hilbert space. Explicit finite-$s$ numerical $K$-matrix data, the Jacobi criterion $P_{J-2}^{(0,4)}(4/s-1)$, exact rational recurrence certificates for $s=3,5$ up to $n=1000$, and the relation to Bessel endpoint regimes are given. We make no claim of exhaustive priority.
 
 ## Files
 
@@ -22,12 +22,12 @@ The closest related work is:
 
 - C. B. Jepsen, *Adelic Amplitudes and Intricacies of Infinite Products*, Nucl. Phys. B 990 (2023) 116094, arXiv:2211.01611.
 
-Jepsen decomposes residues of the scalar p-adic Veneziano four-point amplitude into weighted sums of Gegenbauer polynomials and discusses positivity as a unitarity condition. The present work concerns a different physical object — a four-point tensor amplitude carrying polarizations and field-strength structure — and extracts its \(\lambda=0,\pm2\) helicity sectors in four-dimensional Wigner \(d\)-functions. The specific formulas and conclusions listed in the abstract were not found in the public literature searched; this is not an exhaustive priority claim.
+Jepsen decomposes residues of the scalar p-adic Veneziano four-point amplitude into weighted sums of Gegenbauer polynomials and discusses positivity as a unitarity condition. The present work concerns a different physical object — a four-point tensor amplitude carrying polarizations and field-strength structure — and extracts its $\lambda=0,\pm2$ helicity sectors in four-dimensional Wigner $d$-functions. The specific formulas and conclusions listed in the abstract were not found in the public literature searched; this is not an exhaustive priority claim.
 
 ## Standard ingredients not claimed as new
 
 - p-adic Veneziano / Gelfand–Graev gamma amplitudes and meromorphic spectra;
-- Ward-invariant field strengths \(F_i=k_i\wedge\epsilon_i\) and \(G_{ij}\) contractions;
+- Ward-invariant field strengths $F_i=k_i\wedge\epsilon_i$ and $G_{ij}$ contractions;
 - Heitler K-matrix and unitarity projections for complex amplitudes;
 - Julia/Naimark dilation of contractions;
 - Jacobi Plancherel–Rotach asymptotics and endpoint Bessel limits;
